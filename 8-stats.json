@@ -1,0 +1,87 @@
+{
+  "updated": "2026-11-27T23:22:50+02:00",
+  "platforms": [
+    {
+      "id": "youtube_ar",
+      "icon": "youtube",
+      "name": "يوتيوب — مستر ثعلب",
+      "url": "https://www.youtube.com/channel/UCN6XxhCk3VuTg762yDVoJAA",
+      "followers": 8,
+      "views": 103,
+      "prev_followers": null,
+      "prev_views": null
+    },
+    {
+      "id": "youtube_en",
+      "icon": "youtube",
+      "name": "يوتيوب — Mr. Fox (إنجليزي)",
+      "url": "https://www.youtube.com/channel/UCMlKJ4JY3S6egoR6ZJ1sXIQ",
+      "followers": 4,
+      "views": 57,
+      "prev_followers": null,
+      "prev_views": null
+    },
+    {
+      "id": "tiktok",
+      "icon": "tiktok",
+      "name": "تيك توك — مستر ثعلب",
+      "url": "https://www.tiktok.com/@mr.thalab",
+      "followers": null,
+      "views": null,
+      "prev_followers": null,
+      "prev_views": null
+    },
+    {
+      "id": "instagram",
+      "icon": "instagram",
+      "name": "إنستجرام — مستر ثعلب",
+      "url": "https://www.instagram.com/mr.thalab",
+      "followers": null,
+      "views": null,
+      "prev_followers": null,
+      "prev_views": null
+    },
+    {
+      "id": "facebook",
+      "icon": "facebook",
+      "name": "فيس بوك — صفحة مستر ثعلب",
+      "url": "https://www.facebook.com/profile.php?id=61597016700612",
+      "followers": 0,
+      "views": null,
+      "prev_followers": null,
+      "prev_views": null
+    }
+  ],
+  "videos": [
+    {
+      "title": "٥ عادات بتضيّع فلوسك من غير ما تحس 💸 | مستر ثعلب",
+      "url": "https://www.youtube.com/watch?v=EACTanKSGYg",
+      "thumb": "https://i.ytimg.com/vi/EACTanKSGYg/mqdefault.jpg"
+    },
+    {
+      "title": "حجر رشيد: إزاي اتفك سر الحجر ده؟ | رحلات مستر ثعلب في التاريخ #Shorts",
+      "url": "https://www.youtube.com/watch?v=1ObtvaEngB0",
+      "thumb": "https://i.ytimg.com/vi/1ObtvaEngB0/mqdefault.jpg"
+    },
+    {
+      "title": "إشارة Wow! الغامضة من الفضا سنة 1977 .. ولسه محدش عارف مصدرها | مستر ثعلب",
+      "url": "https://www.youtube.com/watch?v=iyvr93ooPNg",
+      "thumb": "https://i.ytimg.com/vi/iyvr93ooPNg/mqdefault.jpg"
+    },
+    {
+      "title": "الحيوان الصغير اللي نجا في الفضاء! إزاي؟ | سر الدب المائي",
+      "url": "https://www.youtube.com/watch?v=5PAc4z8qgVs",
+      "thumb": "https://i.ytimg.com/vi/5PAc4z8qgVs/mqdefault.jpg"
+    },
+    {
+      "title": "الكمبيوتر اللي عمره ألفين سنة واتلقى في سفينة غرقانة! | رحلات مستر ثعلب في التاريخ #Shorts",
+      "url": "https://www.youtube.com/watch?v=kuDg_0ANXxE",
+      "thumb": "https://i.ytimg.com/vi/kuDg_0ANXxE/mqdefault.jpg"
+    },
+    {
+      "title": "خنجر توت عنخ آمون جه من السما! | رحلات مستر ثعلب في التاريخ #Shorts",
+      "url": "https://www.youtube.com/watch?v=8SyJtkMiHiU",
+      "thumb": "https://i.ytimg.com/vi/8SyJtkMiHiU/mqdefault.jpg"
+    }
+  ]
+}

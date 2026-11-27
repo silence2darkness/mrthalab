@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مستر ثعلب | كل قنواتنا في مكان واحد</title>
+<meta name="description" content="الموقع الرسمي لقناة مستر ثعلب: علوم وتاريخ وغموض كل يوم. تابعنا على يوتيوب وتيك توك وإنستجرام وفيس بوك.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b0b0f;
+    --card: #16161d;
+    --card-hover: #1d1d26;
+    --text: #f5f3ee;
+    --muted: #a3a0ab;
+    --accent: #f97316;
+    --accent-soft: rgba(249, 115, 22, .14);
+    --up: #34d399;
+    --border: #26262f;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Tajawal', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+  /* Hero */
+  header.hero {
+    text-align: center;
+    padding: 56px 20px 36px;
+    background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(249,115,22,.18), transparent 70%);
+  }
+  .logo {
+    width: 110px; height: 110px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 2px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+  .logo img { width: 100%; height: 100%; object-fit: cover; }
+  .logo .fallback { font-size: 52px; }
+  h1 { font-size: 2.4rem; font-weight: 900; letter-spacing: -.5px; }
+  .tagline { color: var(--muted); font-size: 1.1rem; margin-top: 6px; }
+
+  /* Totals */
+  .totals {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin: 28px 0 10px;
+  }
+  .total-card {
+    background: linear-gradient(135deg, var(--accent-soft), transparent 60%), var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 22px;
+    text-align: center;
+  }
+  .total-card .num { font-size: 1.9rem; font-weight: 900; color: var(--accent); }
+  .total-card .num.up { color: var(--up); }
+  .total-card .lbl { color: var(--muted); font-size: .95rem; }
+
+  h2.section {
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin: 38px 0 16px;
+    display: flex; align-items: center; gap: 10px;
+  }
+  h2.section::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+
+  /* Platform cards */
+  .platforms { display: grid; gap: 12px; }
+  .platform {
+    display: flex; align-items: center; gap: 14px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px 18px;
+    text-decoration: none;
+    color: var(--text);
+    transition: background .15s, transform .15s;
+  }
+  .platform:hover { background: var(--card-hover); transform: translateY(-1px); }
+  .p-icon {
+    width: 46px; height: 46px; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; flex-shrink: 0;
+  }
+  .p-body { flex: 1; min-width: 0; }
+  .p-name { font-weight: 800; font-size: 1.05rem; }
+  .p-stats { color: var(--muted); font-size: .9rem; display: flex; flex-wrap: wrap; gap: 6px 14px; }
+  .p-stats b { color: var(--text); font-weight: 700; }
+  .growth { color: var(--up); font-weight: 700; font-size: .85rem; }
+  .growth.na { color: var(--muted); font-weight: 400; }
+  .p-go {
+    color: var(--accent); font-weight: 700; font-size: .9rem;
+    border: 1px solid var(--accent);
+    padding: 6px 14px; border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  /* Videos */
+  .videos { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+  .video {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 16px; overflow: hidden;
+    text-decoration: none; color: var(--text);
+  }
+  .video:hover { background: var(--card-hover); }
+  .video .thumb { width: 100%; aspect-ratio: 16/9; background: #000; display: block; object-fit: cover; }
+  .video .v-title { padding: 12px 14px; font-weight: 700; font-size: .98rem; }
+
+  .about { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 24px; }
+  .about p { color: var(--muted); }
+
+  footer {
+    text-align: center; color: var(--muted);
+    font-size: .85rem; padding: 40px 20px 30px;
+  }
+  .updated { font-size: .8rem; color: var(--muted); text-align: center; margin-top: 8px; }
+
+  @media (max-width: 560px) {
+    h1 { font-size: 1.9rem; }
+    .totals { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .total-card { padding: 16px 12px; }
+    .total-card .num { font-size: 1.4rem; }
+    .p-go { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="logo"><img src="logo.png" alt="مستر ثعلب"></div>
+  <h1>مستر ثعلب</h1>
+  <p class="tagline">علوم وتاريخ وغموض.. حكاية جديدة كل يوم 🦊</p>
+</header>
+
+<main class="wrap">
+
+  <div class="totals">
+    <div class="total-card">
+      <div class="num" id="totalViews">—</div>
+      <div class="lbl">إجمالي المشاهدات على كل المنصات</div>
+    </div>
+    <div class="total-card">
+      <div class="num up" id="viewsGrowth">—</div>
+      <div class="lbl">نمو المشاهدات النهاردة</div>
+    </div>
+    <div class="total-card">
+      <div class="num" id="totalFollowers">—</div>
+      <div class="lbl">إجمالي المتابعين والمشتركين</div>
+    </div>
+    <div class="total-card">
+      <div class="num up" id="followersGrowth">—</div>
+      <div class="lbl">نمو المتابعين النهاردة</div>
+    </div>
+  </div>
+  <p class="updated" id="updatedAt"></p>
+
+  <h2 class="section">قنواتنا على كل المنصات</h2>
+  <div class="platforms" id="platforms"></div>
+
+  <h2 class="section">أحدث الفيديوهات</h2>
+  <div class="videos" id="videos"></div>
+
+  <h2 class="section">عن القناة</h2>
+  <div class="about">
+    <p>
+      مستر ثعلب قناة بتقدملك علوم وتاريخ وحكايات غامضة بأسلوب بسيط وممتع.
+      فيديو جديد وريلز كل يوم: ظواهر علمية غريبة، قصص من التاريخ، ومغامرات الثعلب البروفيسور.
+      تابعنا على منصتك المفضلة، كل المحتوى بيوصلك فين ما كنت.
+    </p>
+  </div>
+
+</main>
+
+<footer>
+  صُنع بحب لفريق مستر ثعلب 🦊
+</footer>
+
+<script>
+const fmt = n => {
+  if (n === null || n === undefined) return '—';
+  if (n >= 1e6) return (n/1e6).toFixed(1).replace('.0','') + 'M';
+  if (n >= 1e3) return (n/1e3).toFixed(1).replace('.0','') + 'K';
+  return String(n);
+};
+const pct = (now, prev) => {
+  if (prev === null || prev === undefined || prev === 0) return null;
+  const p = ((now - prev) / prev) * 100;
+  return (p >= 0 ? '+' : '') + p.toFixed(1) + '%';
+};
+const ICONS = {
+  youtube: {ch:'▶️', bg:'rgba(255,0,0,.12)'},
+  tiktok: {ch:'🎵', bg:'rgba(105,201,208,.12)'},
+  instagram: {ch:'📸', bg:'rgba(225,48,108,.12)'},
+  facebook: {ch:'👍', bg:'rgba(24,119,242,.14)'}
+};
+
+async function load() {
+  let data;
+  try {
+    const r = await fetch('stats.json?ts=' + Date.now(), {cache: 'no-store'});
+    data = await r.json();
+  } catch (e) {
+    document.getElementById('updatedAt').textContent = 'الأرقام بتتحدث قريبًا';
+    return;
+  }
+
+  let tv = 0, tf = 0, ptv = 0, ptf = 0, haveV = false, haveF = false, havePV = false, havePF = false;
+  const wrap = document.getElementById('platforms');
+  wrap.innerHTML = '';
+  for (const p of data.platforms) {
+    if (p.views != null) { tv += p.views; haveV = true; }
+    if (p.followers != null) { tf += p.followers; haveF = true; }
+    if (p.prev_views != null) { ptv += p.prev_views; havePV = true; }
+    if (p.prev_followers != null) { ptf += p.prev_followers; havePF = true; }
+    const ic = ICONS[p.icon] || {ch:'🔗', bg:'var(--accent-soft)'};
+    const gF = pct(p.followers, p.prev_followers);
+    const gV = pct(p.views, p.prev_views);
+    const growthTxt = (gF || gV)
+      ? `<span class="growth">${[gF && ('متابعين ' + gF), gV && ('مشاهدات ' + gV)].filter(Boolean).join(' · ')} ↗</span>`
+      : `<span class="growth na">أول يوم.. النمو يظهر من بكرة</span>`;
+    wrap.insertAdjacentHTML('beforeend', `
+      <a class="platform" href="${p.url}" target="_blank" rel="noopener">
+        <span class="p-icon" style="background:${ic.bg}">${ic.ch}</span>
+        <span class="p-body">
+          <span class="p-name">${p.name}</span>
+          <span class="p-stats">
+            <span>متابعين: <b>${fmt(p.followers)}</b></span>
+            <span>مشاهدات: <b>${fmt(p.views)}</b></span>
+            ${growthTxt}
+          </span>
+        </span>
+        <span class="p-go">تابعنا</span>
+      </a>`);
+  }
+  document.getElementById('totalViews').textContent = haveV ? fmt(tv) : '—';
+  document.getElementById('totalFollowers').textContent = haveF ? fmt(tf) : '—';
+  const gVT = (haveV && havePV) ? pct(tv, ptv) : null;
+  const gFT = (haveF && havePF) ? pct(tf, ptf) : null;
+  document.getElementById('viewsGrowth').textContent = gVT || '—';
+  document.getElementById('followersGrowth').textContent = gFT || '—';
+  if (data.updated) {
+    const d = new Date(data.updated);
+    document.getElementById('updatedAt').textContent =
+      'آخر تحديث للأرقام: ' + d.toLocaleDateString('ar-EG', {day:'numeric', month:'long'}) +
+      ' ' + d.toLocaleTimeString('ar-EG', {hour:'numeric', minute:'2-digit'});
+  }
+
+  const vw = document.getElementById('videos');
+  vw.innerHTML = '';
+  for (const v of (data.videos || [])) {
+    vw.insertAdjacentHTML('beforeend', `
+      <a class="video" href="${v.url}" target="_blank" rel="noopener">
+        ${v.thumb ? `<img class="thumb" src="${v.thumb}" alt="" loading="lazy">` : ''}
+        <span class="v-title">${v.title}</span>
+      </a>`);
+  }
+}
+load();
+</script>
+</body>
+</html>
