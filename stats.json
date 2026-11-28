@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-28T12:18:35+02:00",
+  "updated": "2026-11-28T22:15:02+02:00",
   "platforms": [
     {
       "id": "youtube_ar",
       "icon": "youtube",
       "name": "يوتيوب — مستر ثعلب",
       "url": "https://www.youtube.com/channel/UCN6XxhCk3VuTg762yDVoJAA",
-      "followers": 8,
-      "views": 2075,
-      "prev_followers": null,
-      "prev_views": null
+      "followers": 12,
+      "views": 2118,
+      "prev_followers": 8,
+      "prev_views": 103
     },
     {
       "id": "youtube_en",
@@ -17,9 +17,9 @@
       "name": "يوتيوب — Mr. Fox (إنجليزي)",
       "url": "https://www.youtube.com/channel/UCMlKJ4JY3S6egoR6ZJ1sXIQ",
       "followers": 4,
-      "views": 93,
-      "prev_followers": null,
-      "prev_views": null
+      "views": 97,
+      "prev_followers": 4,
+      "prev_views": 57
     },
     {
       "id": "tiktok",
@@ -47,12 +47,22 @@
       "name": "فيس بوك — صفحة مستر ثعلب",
       "url": "https://www.facebook.com/profile.php?id=61597016700612",
       "followers": 0,
-      "views": 238,
-      "prev_followers": null,
+      "views": 742,
+      "prev_followers": 0,
       "prev_views": null
     }
   ],
   "videos": [
+    {
+      "title": "آلة أنتيكيثيرا: كمبيوتر عمره 2000 سنة؟ #Shorts",
+      "url": "https://www.youtube.com/watch?v=M6pProt2tvQ",
+      "thumb": "https://i.ytimg.com/vi/M6pProt2tvQ/mqdefault.jpg"
+    },
+    {
+      "title": "جمبري السرعوف: ضربة بتفرقع الماية وعيون بتشوف ألوان أكتر مننا | مخلوقات غريبة",
+      "url": "https://www.youtube.com/watch?v=6h3f_PkFeS8",
+      "thumb": "https://i.ytimg.com/vi/6h3f_PkFeS8/mqdefault.jpg"
+    },
     {
       "title": "مغامرات مستر ثعلب 1: أنا اتولدت في عرين الشجرة! #Shorts",
       "url": "https://www.youtube.com/watch?v=g95TGsrPDKo",
@@ -72,16 +82,6 @@
       "title": "حجر رشيد: إزاي اتفك سر الحجر ده؟ | رحلات مستر ثعلب في التاريخ #Shorts",
       "url": "https://www.youtube.com/watch?v=1ObtvaEngB0",
       "thumb": "https://i.ytimg.com/vi/1ObtvaEngB0/mqdefault.jpg"
-    },
-    {
-      "title": "إشارة Wow! الغامضة من الفضا سنة 1977 .. ولسه محدش عارف مصدرها | مستر ثعلب",
-      "url": "https://www.youtube.com/watch?v=iyvr93ooPNg",
-      "thumb": "https://i.ytimg.com/vi/iyvr93ooPNg/mqdefault.jpg"
-    },
-    {
-      "title": "الحيوان الصغير اللي نجا في الفضاء! إزاي؟ | سر الدب المائي",
-      "url": "https://www.youtube.com/watch?v=5PAc4z8qgVs",
-      "thumb": "https://i.ytimg.com/vi/5PAc4z8qgVs/mqdefault.jpg"
     }
   ]
 }
