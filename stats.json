@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T23:22:50+02:00",
+  "updated": "2026-11-28T12:18:35+02:00",
   "platforms": [
     {
       "id": "youtube_ar",
@@ -7,7 +7,7 @@
       "name": "يوتيوب — مستر ثعلب",
       "url": "https://www.youtube.com/channel/UCN6XxhCk3VuTg762yDVoJAA",
       "followers": 8,
-      "views": 103,
+      "views": 2075,
       "prev_followers": null,
       "prev_views": null
     },
@@ -17,7 +17,7 @@
       "name": "يوتيوب — Mr. Fox (إنجليزي)",
       "url": "https://www.youtube.com/channel/UCMlKJ4JY3S6egoR6ZJ1sXIQ",
       "followers": 4,
-      "views": 57,
+      "views": 93,
       "prev_followers": null,
       "prev_views": null
     },
@@ -47,12 +47,22 @@
       "name": "فيس بوك — صفحة مستر ثعلب",
       "url": "https://www.facebook.com/profile.php?id=61597016700612",
       "followers": 0,
-      "views": null,
+      "views": 238,
       "prev_followers": null,
       "prev_views": null
     }
   ],
   "videos": [
+    {
+      "title": "مغامرات مستر ثعلب 1: أنا اتولدت في عرين الشجرة! #Shorts",
+      "url": "https://www.youtube.com/watch?v=g95TGsrPDKo",
+      "thumb": "https://i.ytimg.com/vi/g95TGsrPDKo/mqdefault.jpg"
+    },
+    {
+      "title": "معركة حطين: إزاي المياه والنار حسموا المعركة؟ | أبطال عبر التاريخ",
+      "url": "https://www.youtube.com/watch?v=ngrMMCsEY0Y",
+      "thumb": "https://i.ytimg.com/vi/ngrMMCsEY0Y/mqdefault.jpg"
+    },
     {
       "title": "٥ عادات بتضيّع فلوسك من غير ما تحس 💸 | مستر ثعلب",
       "url": "https://www.youtube.com/watch?v=EACTanKSGYg",
@@ -72,16 +82,6 @@
       "title": "الحيوان الصغير اللي نجا في الفضاء! إزاي؟ | سر الدب المائي",
       "url": "https://www.youtube.com/watch?v=5PAc4z8qgVs",
       "thumb": "https://i.ytimg.com/vi/5PAc4z8qgVs/mqdefault.jpg"
-    },
-    {
-      "title": "الكمبيوتر اللي عمره ألفين سنة واتلقى في سفينة غرقانة! | رحلات مستر ثعلب في التاريخ #Shorts",
-      "url": "https://www.youtube.com/watch?v=kuDg_0ANXxE",
-      "thumb": "https://i.ytimg.com/vi/kuDg_0ANXxE/mqdefault.jpg"
-    },
-    {
-      "title": "خنجر توت عنخ آمون جه من السما! | رحلات مستر ثعلب في التاريخ #Shorts",
-      "url": "https://www.youtube.com/watch?v=8SyJtkMiHiU",
-      "thumb": "https://i.ytimg.com/vi/8SyJtkMiHiU/mqdefault.jpg"
     }
   ]
 }
