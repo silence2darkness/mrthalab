@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:15:02+02:00",
+  "updated": "2026-11-29T11:02:04+02:00",
   "platforms": [
     {
       "id": "youtube_ar",
@@ -7,9 +7,9 @@
       "name": "يوتيوب — مستر ثعلب",
       "url": "https://www.youtube.com/channel/UCN6XxhCk3VuTg762yDVoJAA",
       "followers": 12,
-      "views": 2118,
+      "views": 2964,
       "prev_followers": 8,
-      "prev_views": 103
+      "prev_views": 2075
     },
     {
       "id": "youtube_en",
@@ -19,7 +19,7 @@
       "followers": 4,
       "views": 97,
       "prev_followers": 4,
-      "prev_views": 57
+      "prev_views": 93
     },
     {
       "id": "tiktok",
@@ -46,10 +46,10 @@
       "icon": "facebook",
       "name": "فيس بوك — صفحة مستر ثعلب",
       "url": "https://www.facebook.com/profile.php?id=61597016700612",
-      "followers": 0,
-      "views": 742,
+      "followers": 1,
+      "views": 776,
       "prev_followers": 0,
-      "prev_views": null
+      "prev_views": 238
     }
   ],
   "videos": [
