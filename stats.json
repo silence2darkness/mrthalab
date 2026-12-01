@@ -1,15 +1,15 @@
 {
- "updated": "2026-11-30T22:20:00+02:00",
+ "updated": "2026-12-01T22:20:00+02:00",
  "platforms": [
   {
    "id": "youtube_ar",
    "icon": "youtube",
    "name": "يوتيوب — مستر ثعلب",
    "url": "https://www.youtube.com/channel/UCN6XxhCk3VuTg762yDVoJAA",
-   "followers": 17,
-   "views": 3995,
-   "prev_followers": 15,
-   "prev_views": 2969
+   "followers": 21,
+   "views": 5690,
+   "prev_followers": 17,
+   "prev_views": 3995
   },
   {
    "id": "youtube_en",
@@ -17,9 +17,9 @@
    "name": "يوتيوب — Mr. Fox (إنجليزي)",
    "url": "https://www.youtube.com/channel/UCMlKJ4JY3S6egoR6ZJ1sXIQ",
    "followers": 4,
-   "views": 102,
+   "views": 117,
    "prev_followers": 4,
-   "prev_views": 97
+   "prev_views": 102
   },
   {
    "id": "tiktok",
@@ -36,7 +36,7 @@
    "icon": "instagram",
    "name": "إنستجرام — مستر ثعلب",
    "url": "https://www.instagram.com/tha3lab11",
-   "followers": 0,
+   "followers": 1,
    "views": null,
    "prev_followers": 0,
    "prev_views": null
@@ -54,34 +54,34 @@
  ],
  "videos": [
   {
+   "title": "سفينة ماري سيليست: سفينة لقوها ماشية لوحدها من غير حد عليها #Shorts",
+   "url": "https://www.youtube.com/watch?v=11SkrdDatL0",
+   "thumb": "https://i.ytimg.com/vi/11SkrdDatL0/mqdefault.jpg"
+  },
+  {
+   "title": "قنديل البحر الخالد: الكائن اللي بيرجع شاب تاني | مخلوقات غريبة وفريدة",
+   "url": "https://www.youtube.com/watch?v=a4wrRxntvzA",
+   "thumb": "https://i.ytimg.com/vi/a4wrRxntvzA/mqdefault.jpg"
+  },
+  {
+   "title": "انفجار تونجسكا 1908: الانفجار اللي مسح غابة من غير حفرة | ألغاز وحقائق",
+   "url": "https://www.youtube.com/watch?v=NMUPw4_wjFg",
+   "thumb": "https://i.ytimg.com/vi/NMUPw4_wjFg/mqdefault.jpg"
+  },
+  {
+   "title": "مغامرات مستر ثعلب: الحلقة 4 - الكهف الأزرق #Shorts",
+   "url": "https://www.youtube.com/watch?v=XWASOX2ztPU",
+   "thumb": "https://i.ytimg.com/vi/XWASOX2ztPU/mqdefault.jpg"
+  },
+  {
+   "title": "الزهراوي: أبو الجراحة الحديثة وموسوعة التصريف | أبطال عبر التاريخ",
+   "url": "https://www.youtube.com/watch?v=7JHGQDhgzHQ",
+   "thumb": "https://i.ytimg.com/vi/7JHGQDhgzHQ/mqdefault.jpg"
+  },
+  {
    "title": "معركة العلمين الثانية بالستيك مان | دبابات ومدافع في الصحراء #Shorts",
    "url": "https://www.youtube.com/watch?v=SaSjId-esJI",
    "thumb": "https://i.ytimg.com/vi/SaSjId-esJI/mqdefault.jpg"
-  },
-  {
-   "title": "خطوط نازكا: رسومات ضخمة في صحرا بيرو لسه محدش عارف ليه | ألغاز وحقائق #Shorts",
-   "url": "https://www.youtube.com/watch?v=rvRVTpLeTqc",
-   "thumb": "https://i.ytimg.com/vi/rvRVTpLeTqc/mqdefault.jpg"
-  },
-  {
-   "title": "الدب المائي: المخلوق الأصغر من حبة رمل وبيعيش حتى في الفضاء المفتوح | مخلوقات غريبة",
-   "url": "https://www.youtube.com/watch?v=9gA7DEYYT2c",
-   "thumb": "https://i.ytimg.com/vi/9gA7DEYYT2c/mqdefault.jpg"
-  },
-  {
-   "title": "جوبكلي تبه: الموقع اللي أقدم من ستونهنج بحوالي 6000 سنة | ألغاز وحقائق",
-   "url": "https://www.youtube.com/watch?v=KaVZ1a1RYQA",
-   "thumb": "https://i.ytimg.com/vi/KaVZ1a1RYQA/mqdefault.jpg"
-  },
-  {
-   "title": "ينفع أحضنك يا عمو؟ قصة طفل بائع المناديل | حكايات ومواقف #Shorts",
-   "url": "https://www.youtube.com/watch?v=NK_2qncPRRg",
-   "thumb": "https://i.ytimg.com/vi/NK_2qncPRRg/mqdefault.jpg"
-  },
-  {
-   "title": "مغامرات مستر ثعلب: الحلقة 3 - النهر الكبير #Shorts",
-   "url": "https://www.youtube.com/watch?v=uBJnIH6d4Bw",
-   "thumb": "https://i.ytimg.com/vi/uBJnIH6d4Bw/mqdefault.jpg"
   }
  ]
 }
