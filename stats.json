@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-01T22:20:00+02:00",
+ "updated": "2026-12-02T22:20:00+02:00",
  "platforms": [
   {
    "id": "youtube_ar",
    "icon": "youtube",
    "name": "يوتيوب — مستر ثعلب",
    "url": "https://www.youtube.com/channel/UCN6XxhCk3VuTg762yDVoJAA",
-   "followers": 21,
-   "views": 5690,
-   "prev_followers": 17,
-   "prev_views": 3995
+   "followers": 22,
+   "views": 5974,
+   "prev_followers": 21,
+   "prev_views": 5690
   },
   {
    "id": "youtube_en",
@@ -17,9 +17,9 @@
    "name": "يوتيوب — Mr. Fox (إنجليزي)",
    "url": "https://www.youtube.com/channel/UCMlKJ4JY3S6egoR6ZJ1sXIQ",
    "followers": 4,
-   "views": 117,
+   "views": 127,
    "prev_followers": 4,
-   "prev_views": 102
+   "prev_views": 117
   },
   {
    "id": "tiktok",
@@ -38,7 +38,7 @@
    "url": "https://www.instagram.com/tha3lab11",
    "followers": 1,
    "views": null,
-   "prev_followers": 0,
+   "prev_followers": 1,
    "prev_views": null
   },
   {
@@ -54,34 +54,34 @@
  ],
  "videos": [
   {
-   "title": "سفينة ماري سيليست: سفينة لقوها ماشية لوحدها من غير حد عليها #Shorts",
-   "url": "https://www.youtube.com/watch?v=11SkrdDatL0",
-   "thumb": "https://i.ytimg.com/vi/11SkrdDatL0/mqdefault.jpg"
+   "title": "أخطبوط بيتنكر في حيوانات تانية عشان ينجو | الأخطبوط المقلّد",
+   "url": "https://www.youtube.com/watch?v=Hk_wSMOGD-k",
+   "thumb": "https://i.ytimg.com/vi/Hk_wSMOGD-k/mqdefault.jpg"
   },
   {
-   "title": "قنديل البحر الخالد: الكائن اللي بيرجع شاب تاني | مخلوقات غريبة وفريدة",
-   "url": "https://www.youtube.com/watch?v=a4wrRxntvzA",
-   "thumb": "https://i.ytimg.com/vi/a4wrRxntvzA/mqdefault.jpg"
+   "title": "جيش كامل ضد طيور... وخسر الحرب! حرب الإيمو 1932",
+   "url": "https://www.youtube.com/watch?v=s4UuIfXbuPU",
+   "thumb": "https://i.ytimg.com/vi/s4UuIfXbuPU/mqdefault.jpg"
   },
   {
-   "title": "انفجار تونجسكا 1908: الانفجار اللي مسح غابة من غير حفرة | ألغاز وحقائق",
-   "url": "https://www.youtube.com/watch?v=NMUPw4_wjFg",
-   "thumb": "https://i.ytimg.com/vi/NMUPw4_wjFg/mqdefault.jpg"
+   "title": "قاس حجم الأرض من فوق جبل قبل ألف سنة | أبطال عبر التاريخ",
+   "url": "https://www.youtube.com/watch?v=NhbNsY22KBU",
+   "thumb": "https://i.ytimg.com/vi/NhbNsY22KBU/mqdefault.jpg"
   },
   {
-   "title": "مغامرات مستر ثعلب: الحلقة 4 - الكهف الأزرق #Shorts",
-   "url": "https://www.youtube.com/watch?v=XWASOX2ztPU",
-   "thumb": "https://i.ytimg.com/vi/XWASOX2ztPU/mqdefault.jpg"
+   "title": "إشارة واو: رسالة من الفضاء محدش فهمها #Shorts",
+   "url": "https://www.youtube.com/watch?v=hjzDk_JxvE8",
+   "thumb": "https://i.ytimg.com/vi/hjzDk_JxvE8/mqdefault.jpg"
   },
   {
-   "title": "الزهراوي: أبو الجراحة الحديثة وموسوعة التصريف | أبطال عبر التاريخ",
-   "url": "https://www.youtube.com/watch?v=7JHGQDhgzHQ",
-   "thumb": "https://i.ytimg.com/vi/7JHGQDhgzHQ/mqdefault.jpg"
+   "title": "جمبري السرعوف: أقوى ضربة وأغرب عيون في البحر | مخلوقات غريبة",
+   "url": "https://www.youtube.com/watch?v=zAiyfq0FFBI",
+   "thumb": "https://i.ytimg.com/vi/zAiyfq0FFBI/mqdefault.jpg"
   },
   {
-   "title": "معركة العلمين الثانية بالستيك مان | دبابات ومدافع في الصحراء #Shorts",
-   "url": "https://www.youtube.com/watch?v=SaSjId-esJI",
-   "thumb": "https://i.ytimg.com/vi/SaSjId-esJI/mqdefault.jpg"
+   "title": "مغامرات مستر ثعلب: الحلقة 5 - لغز البومة #Shorts",
+   "url": "https://www.youtube.com/watch?v=CvoOgBzOVws",
+   "thumb": "https://i.ytimg.com/vi/CvoOgBzOVws/mqdefault.jpg"
   }
  ]
 }
