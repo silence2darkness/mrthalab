@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-02T22:20:00+02:00",
+ "updated": "2026-12-03T22:20:00+02:00",
  "platforms": [
   {
    "id": "youtube_ar",
    "icon": "youtube",
    "name": "يوتيوب — مستر ثعلب",
    "url": "https://www.youtube.com/channel/UCN6XxhCk3VuTg762yDVoJAA",
-   "followers": 22,
-   "views": 5974,
-   "prev_followers": 21,
-   "prev_views": 5690
+   "followers": 23,
+   "views": 6293,
+   "prev_followers": 22,
+   "prev_views": 5974
   },
   {
    "id": "youtube_en",
@@ -17,9 +17,9 @@
    "name": "يوتيوب — Mr. Fox (إنجليزي)",
    "url": "https://www.youtube.com/channel/UCMlKJ4JY3S6egoR6ZJ1sXIQ",
    "followers": 4,
-   "views": 127,
+   "views": 144,
    "prev_followers": 4,
-   "prev_views": 117
+   "prev_views": 127
   },
   {
    "id": "tiktok",
@@ -54,6 +54,16 @@
  ],
  "videos": [
   {
+   "title": "الثعلب الصغير وحجر القمر | الحلقة 6: لغز البومة #Shorts",
+   "url": "https://www.youtube.com/watch?v=AfDxJxnvo8Y",
+   "thumb": "https://i.ytimg.com/vi/AfDxJxnvo8Y/mqdefault.jpg"
+  },
+  {
+   "title": "الأخطبوط: 3 قلوب ودم أزرق | مخلوقات غريبة وفريدة",
+   "url": "https://www.youtube.com/watch?v=XSkBrYMK1FE",
+   "thumb": "https://i.ytimg.com/vi/XSkBrYMK1FE/mqdefault.jpg"
+  },
+  {
    "title": "أخطبوط بيتنكر في حيوانات تانية عشان ينجو | الأخطبوط المقلّد",
    "url": "https://www.youtube.com/watch?v=Hk_wSMOGD-k",
    "thumb": "https://i.ytimg.com/vi/Hk_wSMOGD-k/mqdefault.jpg"
@@ -72,16 +82,6 @@
    "title": "إشارة واو: رسالة من الفضاء محدش فهمها #Shorts",
    "url": "https://www.youtube.com/watch?v=hjzDk_JxvE8",
    "thumb": "https://i.ytimg.com/vi/hjzDk_JxvE8/mqdefault.jpg"
-  },
-  {
-   "title": "جمبري السرعوف: أقوى ضربة وأغرب عيون في البحر | مخلوقات غريبة",
-   "url": "https://www.youtube.com/watch?v=zAiyfq0FFBI",
-   "thumb": "https://i.ytimg.com/vi/zAiyfq0FFBI/mqdefault.jpg"
-  },
-  {
-   "title": "مغامرات مستر ثعلب: الحلقة 5 - لغز البومة #Shorts",
-   "url": "https://www.youtube.com/watch?v=CvoOgBzOVws",
-   "thumb": "https://i.ytimg.com/vi/CvoOgBzOVws/mqdefault.jpg"
   }
  ]
 }
