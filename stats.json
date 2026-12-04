@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-03T22:20:00+02:00",
+ "updated": "2026-12-04T22:20:00+02:00",
  "platforms": [
   {
    "id": "youtube_ar",
    "icon": "youtube",
    "name": "يوتيوب — مستر ثعلب",
    "url": "https://www.youtube.com/channel/UCN6XxhCk3VuTg762yDVoJAA",
-   "followers": 23,
-   "views": 6293,
-   "prev_followers": 22,
-   "prev_views": 5974
+   "followers": 26,
+   "views": 6680,
+   "prev_followers": 23,
+   "prev_views": 6293
   },
   {
    "id": "youtube_en",
@@ -17,9 +17,9 @@
    "name": "يوتيوب — Mr. Fox (إنجليزي)",
    "url": "https://www.youtube.com/channel/UCMlKJ4JY3S6egoR6ZJ1sXIQ",
    "followers": 4,
-   "views": 144,
+   "views": 158,
    "prev_followers": 4,
-   "prev_views": 127
+   "prev_views": 144
   },
   {
    "id": "tiktok",
@@ -54,34 +54,34 @@
  ],
  "videos": [
   {
+   "title": "قرش جرينلاند: السمكة اللي بتعيش أكتر من 270 سنة #Shorts",
+   "url": "https://www.youtube.com/watch?v=0pjG7dDZw6w",
+   "thumb": "https://i.ytimg.com/vi/0pjG7dDZw6w/mqdefault.jpg"
+  },
+  {
+   "title": "أعمق حفرة حفرها الإنسان: بئر كولا في روسيا #Shorts",
+   "url": "https://www.youtube.com/watch?v=qGgnLIOC9z0",
+   "thumb": "https://i.ytimg.com/vi/qGgnLIOC9z0/mqdefault.jpg"
+  },
+  {
+   "title": "إزاي تنضف الطاسة المحروقة من غير ما تخدشها؟ #Shorts",
+   "url": "https://www.youtube.com/watch?v=M51orAsOr7k",
+   "thumb": "https://i.ytimg.com/vi/M51orAsOr7k/mqdefault.jpg"
+  },
+  {
+   "title": "فاطمة الفهرية: السيدة اللي بنت أقدم جامعة؟ | أبطال عبر التاريخ",
+   "url": "https://www.youtube.com/watch?v=sDcGfEj2hGY",
+   "thumb": "https://i.ytimg.com/vi/sDcGfEj2hGY/mqdefault.jpg"
+  },
+  {
+   "title": "رسالة من الأرض للفضاء: اسطوانة فويجر الذهبية #Shorts",
+   "url": "https://www.youtube.com/watch?v=oNU5jPr2IcI",
+   "thumb": "https://i.ytimg.com/vi/oNU5jPr2IcI/mqdefault.jpg"
+  },
+  {
    "title": "الثعلب الصغير وحجر القمر | الحلقة 6: لغز البومة #Shorts",
    "url": "https://www.youtube.com/watch?v=AfDxJxnvo8Y",
    "thumb": "https://i.ytimg.com/vi/AfDxJxnvo8Y/mqdefault.jpg"
-  },
-  {
-   "title": "الأخطبوط: 3 قلوب ودم أزرق | مخلوقات غريبة وفريدة",
-   "url": "https://www.youtube.com/watch?v=XSkBrYMK1FE",
-   "thumb": "https://i.ytimg.com/vi/XSkBrYMK1FE/mqdefault.jpg"
-  },
-  {
-   "title": "أخطبوط بيتنكر في حيوانات تانية عشان ينجو | الأخطبوط المقلّد",
-   "url": "https://www.youtube.com/watch?v=Hk_wSMOGD-k",
-   "thumb": "https://i.ytimg.com/vi/Hk_wSMOGD-k/mqdefault.jpg"
-  },
-  {
-   "title": "جيش كامل ضد طيور... وخسر الحرب! حرب الإيمو 1932",
-   "url": "https://www.youtube.com/watch?v=s4UuIfXbuPU",
-   "thumb": "https://i.ytimg.com/vi/s4UuIfXbuPU/mqdefault.jpg"
-  },
-  {
-   "title": "قاس حجم الأرض من فوق جبل قبل ألف سنة | أبطال عبر التاريخ",
-   "url": "https://www.youtube.com/watch?v=NhbNsY22KBU",
-   "thumb": "https://i.ytimg.com/vi/NhbNsY22KBU/mqdefault.jpg"
-  },
-  {
-   "title": "إشارة واو: رسالة من الفضاء محدش فهمها #Shorts",
-   "url": "https://www.youtube.com/watch?v=hjzDk_JxvE8",
-   "thumb": "https://i.ytimg.com/vi/hjzDk_JxvE8/mqdefault.jpg"
   }
  ]
 }
