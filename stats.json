@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-05T11:20:00+02:00",
+ "updated": "2026-12-05T22:20:00+02:00",
  "platforms": [
   {
    "id": "youtube_ar",
    "icon": "youtube",
    "name": "يوتيوب — مستر ثعلب",
    "url": "https://www.youtube.com/channel/UCN6XxhCk3VuTg762yDVoJAA",
-   "followers": 26,
-   "views": 6680,
-   "prev_followers": 23,
-   "prev_views": 6293
+   "followers": 29,
+   "views": 9111,
+   "prev_followers": 26,
+   "prev_views": 6680
   },
   {
    "id": "youtube_en",
@@ -17,9 +17,9 @@
    "name": "يوتيوب — Mr. Fox (إنجليزي)",
    "url": "https://www.youtube.com/channel/UCMlKJ4JY3S6egoR6ZJ1sXIQ",
    "followers": 4,
-   "views": 158,
+   "views": 648,
    "prev_followers": 4,
-   "prev_views": 144
+   "prev_views": 158
   },
   {
    "id": "tiktok",
@@ -46,13 +46,28 @@
    "icon": "facebook",
    "name": "فيس بوك — صفحة مستر ثعلب (إجمالي من إنشاء الصفحة)",
    "url": "https://www.facebook.com/profile.php?id=61597016700612",
-   "followers": 114,
+   "followers": 115,
    "views": 647,
    "prev_followers": 114,
    "prev_views": 647
   }
  ],
  "videos": [
+  {
+   "title": "الصخور اللي بتتحرك لوحدها في وادي الموت | لغز ريس تراك بلايا #Shorts",
+   "url": "https://www.youtube.com/watch?v=s31vAAfRujY",
+   "thumb": "https://i.ytimg.com/vi/s31vAAfRujY/mqdefault.jpg"
+  },
+  {
+   "title": "قريدس المسدس: فرقعة واحدة بتطلع ومضة نور وحرارة قريبة من سطح الشمس",
+   "url": "https://www.youtube.com/watch?v=HxTuHlqhGns",
+   "thumb": "https://i.ytimg.com/vi/HxTuHlqhGns/mqdefault.jpg"
+  },
+  {
+   "title": "شلالات الدم في أنتاركتيكا: ميه حمراء بتطلع من الجليد ومش دم",
+   "url": "https://www.youtube.com/watch?v=QE9SHsQk6tQ",
+   "thumb": "https://i.ytimg.com/vi/QE9SHsQk6tQ/mqdefault.jpg"
+  },
   {
    "title": "قرش جرينلاند: السمكة اللي بتعيش أكتر من 270 سنة #Shorts",
    "url": "https://www.youtube.com/watch?v=0pjG7dDZw6w",
@@ -67,21 +82,6 @@
    "title": "إزاي تنضف الطاسة المحروقة من غير ما تخدشها؟ #Shorts",
    "url": "https://www.youtube.com/watch?v=M51orAsOr7k",
    "thumb": "https://i.ytimg.com/vi/M51orAsOr7k/mqdefault.jpg"
-  },
-  {
-   "title": "فاطمة الفهرية: السيدة اللي بنت أقدم جامعة؟ | أبطال عبر التاريخ",
-   "url": "https://www.youtube.com/watch?v=sDcGfEj2hGY",
-   "thumb": "https://i.ytimg.com/vi/sDcGfEj2hGY/mqdefault.jpg"
-  },
-  {
-   "title": "رسالة من الأرض للفضاء: اسطوانة فويجر الذهبية #Shorts",
-   "url": "https://www.youtube.com/watch?v=oNU5jPr2IcI",
-   "thumb": "https://i.ytimg.com/vi/oNU5jPr2IcI/mqdefault.jpg"
-  },
-  {
-   "title": "الثعلب الصغير وحجر القمر | الحلقة 6: لغز البومة #Shorts",
-   "url": "https://www.youtube.com/watch?v=AfDxJxnvo8Y",
-   "thumb": "https://i.ytimg.com/vi/AfDxJxnvo8Y/mqdefault.jpg"
   }
  ]
 }
