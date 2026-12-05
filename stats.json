@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:20:00+02:00",
+ "updated": "2026-12-05T11:20:00+02:00",
  "platforms": [
   {
    "id": "youtube_ar",
@@ -44,12 +44,12 @@
   {
    "id": "facebook",
    "icon": "facebook",
-   "name": "فيس بوك — صفحة مستر ثعلب",
+   "name": "فيس بوك — صفحة مستر ثعلب (إجمالي من إنشاء الصفحة)",
    "url": "https://www.facebook.com/profile.php?id=61597016700612",
-   "followers": 1,
-   "views": 1032,
-   "prev_followers": 1,
-   "prev_views": 1032
+   "followers": 114,
+   "views": 647,
+   "prev_followers": 114,
+   "prev_views": 647
   }
  ],
  "videos": [
