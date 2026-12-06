@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-05T22:20:00+02:00",
+ "updated": "2026-12-06T22:20:00+02:00",
  "platforms": [
   {
    "id": "youtube_ar",
    "icon": "youtube",
    "name": "يوتيوب — مستر ثعلب",
    "url": "https://www.youtube.com/channel/UCN6XxhCk3VuTg762yDVoJAA",
-   "followers": 29,
-   "views": 9111,
-   "prev_followers": 26,
-   "prev_views": 6680
+   "followers": 30,
+   "views": 12141,
+   "prev_followers": 29,
+   "prev_views": 9111
   },
   {
    "id": "youtube_en",
@@ -17,9 +17,9 @@
    "name": "يوتيوب — Mr. Fox (إنجليزي)",
    "url": "https://www.youtube.com/channel/UCMlKJ4JY3S6egoR6ZJ1sXIQ",
    "followers": 4,
-   "views": 648,
+   "views": 2550,
    "prev_followers": 4,
-   "prev_views": 158
+   "prev_views": 648
   },
   {
    "id": "tiktok",
@@ -47,12 +47,17 @@
    "name": "فيس بوك — صفحة مستر ثعلب (إجمالي من إنشاء الصفحة)",
    "url": "https://www.facebook.com/profile.php?id=61597016700612",
    "followers": 115,
-   "views": 647,
-   "prev_followers": 114,
+   "views": 19382,
+   "prev_followers": 115,
    "prev_views": 647
   }
  ],
  "videos": [
+  {
+   "title": "الجزيرة اللي مشيت ورا مستر ثعلب | قصة قصيرة #Shorts",
+   "url": "https://www.youtube.com/watch?v=uhlGLb6VAaQ",
+   "thumb": "https://i.ytimg.com/vi/uhlGLb6VAaQ/mqdefault.jpg"
+  },
   {
    "title": "الصخور اللي بتتحرك لوحدها في وادي الموت | لغز ريس تراك بلايا #Shorts",
    "url": "https://www.youtube.com/watch?v=s31vAAfRujY",
@@ -77,11 +82,6 @@
    "title": "أعمق حفرة حفرها الإنسان: بئر كولا في روسيا #Shorts",
    "url": "https://www.youtube.com/watch?v=qGgnLIOC9z0",
    "thumb": "https://i.ytimg.com/vi/qGgnLIOC9z0/mqdefault.jpg"
-  },
-  {
-   "title": "إزاي تنضف الطاسة المحروقة من غير ما تخدشها؟ #Shorts",
-   "url": "https://www.youtube.com/watch?v=M51orAsOr7k",
-   "thumb": "https://i.ytimg.com/vi/M51orAsOr7k/mqdefault.jpg"
   }
  ]
 }
