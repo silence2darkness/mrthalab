@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-06T22:25:00+02:00",
+ "updated": "2026-12-07T22:20:00+02:00",
  "platforms": [
   {
    "id": "youtube_ar",
    "icon": "youtube",
    "name": "يوتيوب — مستر ثعلب",
    "url": "https://www.youtube.com/channel/UCN6XxhCk3VuTg762yDVoJAA",
-   "followers": 30,
-   "views": 12141,
-   "prev_followers": 29,
-   "prev_views": 9111
+   "followers": 35,
+   "views": 12733,
+   "prev_followers": 30,
+   "prev_views": 12141
   },
   {
    "id": "youtube_en",
@@ -17,9 +17,9 @@
    "name": "يوتيوب — Mr. Fox (إنجليزي)",
    "url": "https://www.youtube.com/channel/UCMlKJ4JY3S6egoR6ZJ1sXIQ",
    "followers": 4,
-   "views": 2550,
+   "views": 2650,
    "prev_followers": 4,
-   "prev_views": 648
+   "prev_views": 2550
   },
   {
    "id": "tiktok",
@@ -46,13 +46,23 @@
    "icon": "facebook",
    "name": "فيس بوك — صفحة مستر ثعلب (إجمالي من إنشاء الصفحة)",
    "url": "https://www.facebook.com/profile.php?id=61597016700612",
-   "followers": 115,
-   "views": 19382,
+   "followers": 116,
+   "views": 21650,
    "prev_followers": 115,
    "prev_views": 19382
   }
  ],
  "videos": [
+  {
+   "title": "وباء الرقص في ستراسبورغ سنة 1518 | مستر ثعلب",
+   "url": "https://www.youtube.com/watch?v=4usv2xfaX94",
+   "thumb": "https://i.ytimg.com/vi/4usv2xfaX94/mqdefault.jpg"
+  },
+  {
+   "title": "نهوض النصل الشمالي | فيلم قصير",
+   "url": "https://www.youtube.com/watch?v=oBX2-YlBfZg",
+   "thumb": "https://i.ytimg.com/vi/oBX2-YlBfZg/mqdefault.jpg"
+  },
   {
    "title": "الجزيرة اللي مشيت ورا مستر ثعلب | قصة قصيرة #Shorts",
    "url": "https://www.youtube.com/watch?v=uhlGLb6VAaQ",
@@ -72,16 +82,6 @@
    "title": "شلالات الدم في أنتاركتيكا: ميه حمراء بتطلع من الجليد ومش دم",
    "url": "https://www.youtube.com/watch?v=QE9SHsQk6tQ",
    "thumb": "https://i.ytimg.com/vi/QE9SHsQk6tQ/mqdefault.jpg"
-  },
-  {
-   "title": "قرش جرينلاند: السمكة اللي بتعيش أكتر من 270 سنة #Shorts",
-   "url": "https://www.youtube.com/watch?v=0pjG7dDZw6w",
-   "thumb": "https://i.ytimg.com/vi/0pjG7dDZw6w/mqdefault.jpg"
-  },
-  {
-   "title": "أعمق حفرة حفرها الإنسان: بئر كولا في روسيا #Shorts",
-   "url": "https://www.youtube.com/watch?v=qGgnLIOC9z0",
-   "thumb": "https://i.ytimg.com/vi/qGgnLIOC9z0/mqdefault.jpg"
   }
  ]
 }
