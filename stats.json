@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-10T22:20:00+02:00",
+ "updated": "2026-12-11T10:30:00+02:00",
  "platforms": [
   {
    "id": "youtube_ar",
    "icon": "youtube",
    "name": "يوتيوب — مستر ثعلب",
    "url": "https://www.youtube.com/channel/UCN6XxhCk3VuTg762yDVoJAA",
-   "followers": 39,
-   "views": 16124,
-   "prev_followers": 38,
-   "prev_views": 16094
+   "followers": 38,
+   "views": 16182,
+   "prev_followers": 39,
+   "prev_views": 16124
   },
   {
    "id": "youtube_en",
@@ -17,9 +17,9 @@
    "name": "يوتيوب — Mr. Fox (إنجليزي)",
    "url": "https://www.youtube.com/channel/UCMlKJ4JY3S6egoR6ZJ1sXIQ",
    "followers": 4,
-   "views": 2756,
+   "views": 2762,
    "prev_followers": 4,
-   "prev_views": 2750
+   "prev_views": 2756
   },
   {
    "id": "tiktok",
