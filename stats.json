@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:20:00+02:00",
+ "updated": "2026-12-13T10:30:00+02:00",
  "platforms": [
   {
    "id": "youtube_ar",
@@ -7,9 +7,9 @@
    "name": "يوتيوب — مستر ثعلب",
    "url": "https://www.youtube.com/channel/UCN6XxhCk3VuTg762yDVoJAA",
    "followers": 40,
-   "views": 16535,
+   "views": 16558,
    "prev_followers": 40,
-   "prev_views": 16192
+   "prev_views": 16535
   },
   {
    "id": "youtube_en",
@@ -19,7 +19,7 @@
    "followers": 4,
    "views": 2774,
    "prev_followers": 4,
-   "prev_views": 2762
+   "prev_views": 2774
   },
   {
    "id": "tiktok",
